@@ -1,6 +1,6 @@
 # Skand Vijay
 
-Software engineer. I build developer infrastructure and tools for AI coding agents.
+I build developer infrastructure and tools for AI coding agents.
 
 [skandvijay.com](https://skandvijay.com) · [LinkedIn](https://www.linkedin.com/in/skandvijay) · Carnegie Mellon
 
