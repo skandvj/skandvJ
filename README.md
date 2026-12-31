@@ -17,6 +17,9 @@ Gives coding agents the real design system, so generated UI matches the product 
 **[Enablement Hub](https://github.com/skandvj/enablement-hub)**  
 Puts guides, tools, and workflows in one place, so engineers spend less time searching.
 
+**[Duplicate Job Detection](https://github.com/skandvj/duplicate-job-posting-detection)**  
+Finds near-duplicate job posts, so search results stay useful and people waste less time on repeats.
+
 ## Product
 
 **[Protograms](https://protograms.com)**  
