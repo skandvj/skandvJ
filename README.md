@@ -6,7 +6,7 @@ I build developer infrastructure and tools for AI coding agents.
 
 ## Open source
 
-**[ChangeSafety](https://github.com/skandvj/changesafety)** · Apache-2.0  
+**[ChangeSafety](https://www.changesafety.com/)** · Apache-2.0 · [Code](https://github.com/skandvj/changesafety)  
 Runs only the checks a code change needs, which cuts CI time and cost.
 
 ## Public repositories
